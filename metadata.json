@@ -1,0 +1,6 @@
+{
+  "name": "NightFall: Worlds",
+  "description": "An offline-capable 3D open-world survival RPG with dynamic weather, realistic interiors, vehicles, intelligent NPCs, and branching storylines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
